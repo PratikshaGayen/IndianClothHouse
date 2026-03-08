@@ -1,6 +1,11 @@
 import { motion } from "framer-motion";
 
 export function Location() {
+  const mapsUrl =
+    "https://www.google.com/maps/place/Indian+Cloth+House+-+Best+Garments+Shop+in+Sonarpur/@22.4421777,88.4221537,15z/data=!3m1!4b1!4m6!3m5!1s0x3a02726155ea49ab:0x36eb80311b00c99d!8m2!3d22.442178!4d88.4324534!16s%2Fg%2F1tjwg4l7";
+  const mapsEmbedUrl =
+    "https://www.google.com/maps?q=Indian+Cloth+House+-+Best+Garments+Shop+in+Sonarpur&output=embed";
+
   return (
     <section id="location" className="py-20 lg:py-32 bg-card border-t border-border">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -19,6 +24,14 @@ export function Location() {
             <p className="text-lg text-foreground/80 mb-6">
               Experience the quality of our fabrics firsthand. Our doors are open 7 days a week.
             </p>
+            <a
+              href={mapsUrl}
+              target="_blank"
+              rel="noreferrer"
+              className="inline-flex text-primary font-semibold hover:underline mb-6"
+            >
+              Open in Google Maps
+            </a>
             <div className="space-y-4 text-foreground/70">
               <p><strong>Monday - Saturday:</strong> 10:00 AM - 9:00 PM</p>
               <p><strong>Sunday:</strong> 11:00 AM - 8:00 PM</p>
@@ -35,7 +48,7 @@ export function Location() {
             {/* Embedded Google Map */}
             <iframe
               title="Indian Cloth House Location"
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3502.06214151741!2d77.21855631508253!3d28.627902482419515!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390cfd37b741d057%3A0xcde1980350d77196!2sConnaught%20Place%2C%20New%20Delhi%2C%20Delhi!5e0!3m2!1sen!2sin!4v1689945000000!5m2!1sen!2sin"
+              src={mapsEmbedUrl}
               width="100%"
               height="100%"
               style={{ border: 0 }}

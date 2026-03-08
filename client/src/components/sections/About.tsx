@@ -18,12 +18,12 @@ export function About() {
           >
             {/* boutique interior / tailor shop */}
             <img
-              src="https://images.unsplash.com/photo-1599839619722-39751411ea63?q=80&w=1000&auto=format&fit=crop"
+              src="https://lh3.googleusercontent.com/gps-cs-s/AHVAwerLA8fjFD9nRFGdJj1eHl8vb9PFUxR83JI9mAbMmVWKgMX3pwB1LMcsWQaeUN6-pTBtbyz7_TT_PpeyQY45f2Y5z9LFJepuNASMpAszTzSepGUIpf8kkFYeheA8X4KhokYIDeI=s1600"
               alt="Inside Indian Cloth House"
               className="rounded-2xl shadow-2xl object-cover h-[500px] w-full"
             />
             <div className="absolute -bottom-8 -right-8 bg-background p-6 rounded-2xl shadow-xl hidden md:block">
-              <p className="font-display text-4xl font-bold text-primary mb-1">25+</p>
+              <p className="font-display text-4xl font-bold text-primary mb-1">+54</p>
               <p className="text-sm font-medium text-foreground/70 uppercase tracking-wider">Years of Trust</p>
             </div>
           </motion.div>

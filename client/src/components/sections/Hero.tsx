@@ -8,8 +8,8 @@ export function Hero() {
       <div className="absolute inset-0 z-0">
         {/* elegant clothing/fabric macro shot */}
         <img
-          src="https://images.unsplash.com/photo-1558769132-cb1aea458c5e?q=80&w=2000&auto=format&fit=crop"
-          alt="Elegant Indian Clothing Fabric"
+          src="https://lh3.googleusercontent.com/p/AF1QipPqdYbY3WjO3nWeNdLBo0GkuVTcfQWlrB4CvIcW=s1360-w1360-h1020-rw"
+          alt="Indian Cloth House storefront"
           className="w-full h-full object-cover"
         />
         <div className="absolute inset-0 bg-gradient-to-r from-background/95 via-background/80 to-background/40" />

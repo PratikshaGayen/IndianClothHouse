@@ -1,6 +1,7 @@
 import { useState, useEffect } from "react";
-import { Menu, X, ShoppingBag } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { motion, AnimatePresence } from "framer-motion";
+import { BrandLogo } from "@/components/layout/BrandLogo";
 
 const navLinks = [
   { name: "Home", href: "#home" },
@@ -37,12 +38,10 @@ export function Navbar() {
             href="#home"
             className="flex items-center gap-2 group transition-opacity hover:opacity-80"
           >
-            <div className="w-10 h-10 rounded-full bg-primary flex items-center justify-center text-primary-foreground shadow-md">
-              <ShoppingBag className="w-5 h-5" />
-            </div>
-            <span className="font-display font-bold text-xl sm:text-2xl text-foreground">
-              Indian Cloth House
-            </span>
+            <BrandLogo
+              imageClassName="h-12"
+              textClassName="text-xl sm:text-2xl text-foreground"
+            />
           </a>
 
           {/* Desktop Nav */}

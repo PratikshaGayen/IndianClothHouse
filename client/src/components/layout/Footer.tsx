@@ -1,7 +1,10 @@
 import { MapPin, Phone, Mail, Instagram, Facebook } from "lucide-react";
+import { BrandLogo } from "@/components/layout/BrandLogo";
 
 export function Footer() {
   const currentYear = new Date().getFullYear();
+  const mapsUrl =
+    "https://www.google.com/maps/place/Indian+Cloth+House+-+Best+Garments+Shop+in+Sonarpur/@22.4421777,88.4221537,15z/data=!3m1!4b1!4m6!3m5!1s0x3a02726155ea49ab:0x36eb80311b00c99d!8m2!3d22.442178!4d88.4324534!16s%2Fg%2F1tjwg4l7";
 
   return (
     <footer className="bg-foreground text-background py-12 lg:py-16">
@@ -10,9 +13,10 @@ export function Footer() {
           
           {/* Brand */}
           <div className="space-y-4">
-            <h3 className="font-display text-2xl font-bold text-background">
-              Indian Cloth House
-            </h3>
+            <BrandLogo
+              imageClassName="h-14"
+              textClassName="text-2xl text-background"
+            />
             <p className="text-background/70 max-w-sm">
               Bringing you the finest selection of quality clothing for every occasion. Experience elegance and tradition woven together.
             </p>
@@ -43,7 +47,16 @@ export function Footer() {
             <ul className="space-y-4">
               <li className="flex items-start gap-3 text-background/70">
                 <MapPin className="w-5 h-5 text-primary shrink-0 mt-0.5" />
-                <span>123 Fashion Street, Heritage Market<br />New Delhi, 110001</span>
+                <a
+                  href={mapsUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="hover:text-white transition-colors"
+                >
+                  Indian Cloth House
+                  <br />
+                  No. 24, Near Sonarpur Bazar, Sonapur Station East Side, Sonarpur Bhangor Road, Sonarpur, Kolkata-700150, West Bengal, India
+                </a>
               </li>
               <li className="flex items-center gap-3 text-background/70">
                 <Phone className="w-5 h-5 text-primary shrink-0" />
